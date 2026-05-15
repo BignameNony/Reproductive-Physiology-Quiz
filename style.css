@@ -1,0 +1,134 @@
+/* General page styling */
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* centers vertically */
+  margin: 0;
+}
+
+/* Login and exam containers */
+.login-container, .exam-container {
+  background: #fff;
+  padding: 40px;
+  max-width: 900px;
+  width: 95%;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  text-align: center;
+  font-size: 18px; /* overall font size increased */
+}
+
+/* Login page headings */
+.login-container h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.login-container h2 {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.author {
+  font-size: 26px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+/* Input field for login */
+input[type="text"] {
+  padding: 14px;
+  width: 70%;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Green Start Exam button */
+#startBtn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#startBtn:hover {
+  background-color: darkgreen;
+}
+
+/* Exam page buttons */
+button {
+  border: none;
+  padding: 14px 30px;
+  margin: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Green buttons (Prev, Next) */
+#prevBtn, #nextBtn {
+  background-color: green;
+  color: white;
+}
+
+#prevBtn:hover, #nextBtn:hover {
+  background-color: darkgreen;
+}
+
+/* Red Submit button */
+#submitBtn {
+  background-color: red;
+  color: white;
+}
+
+#submitBtn:hover {
+  background-color: darkred;
+}
+
+/* Question text */
+#question-container p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Options styling */
+#question-container div {
+  margin: 12px 0;
+  text-align: left;
+  font-size: 18px;
+}
+
+/* Result and review section */
+#result {
+  font-size: 20px;
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+#review {
+  margin-top: 30px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Timer styling */
+#timer {
+  font-size: 20px;
+  font-weight: bold;
+  color: red;
+  margin-bottom: 20px;
+}
